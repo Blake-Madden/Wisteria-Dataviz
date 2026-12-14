@@ -1,6 +1,9 @@
 Wisteria Dataviz
 =============================
 
+This project has been migrated to the [Eclipse Foundation](https://github.com/eclipse-wisteria-dataviz/Wisteria-Dataviz).
+Please go there for new features and updates.
+
 <img src="wisteria-dv.svg" width="200" />
 
 | Platforms     | Result        |
